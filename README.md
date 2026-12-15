@@ -23,12 +23,14 @@
 
 [SIGAA - Resumo do Componente Curricular (Código: FGA0095)](https://sigaa.unb.br/sigaa/link/public/ensino/visualizarComponente/179009)
 
-Créditos: 4 integralizáveis; Carga horária semanal prevista: 8 horas (4 horas de atividades práticas; 4 horas de estudo).
+Créditos: 4 integralizáveis; Carga horária semanal prevista: 8 horas (4 horas de atividades presenciais; 4 horas de estudo).
 
-### PRÉ-REQUISITOS: 
-FGA0102 Sinais e Sistemas para Engenharia \
-& \
-FGA0157 Probabilidade e Estatística Aplicado à Engenharia.  
+### PRÉ-REQUISITOS:
+- MAT0031 – Introdução à Álgebra Linear; 
+- FGA0157 – Probabilidade e Estatística Aplicadas à Engenharia; 
+- CIC0004 – Algoritmos e Programação de Computadores.
+
+*Pré-requisitos aprovados na 50ª Reunião do Colegiado do Curso de Engenharia Eletrônica da Faculdade de Ciências e Tecnologias em Engenharia (FCTE/UnB).*
 
 
 ---
