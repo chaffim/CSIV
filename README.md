@@ -1,5 +1,5 @@
 # CSIV
-**Codificação e Compressão de Sinais, Imagens e Vídeo (CSIV)**
+**FGA0095 - Codificação e Compressão de Sinais, Imagens e Vídeo (CSIV)**
 <br />
 
 *Disciplina Optativa de Graduação em Engenharia Eletrônica da Universidade de Brasília - UnB*
