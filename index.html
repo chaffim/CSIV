@@ -21,20 +21,16 @@
             line-height: 1.7;
             color: #1e1e1e;
             background: #ffffff;
-            padding: 24px 16px;
+            padding: 16px clamp(12px, 3vw, 40px);
             min-height: 100vh;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
+            width: 100%;
         }
 
         .container {
-            max-width: 900px;
             width: 100%;
+            max-width: 100%;
             background: #ffffff;
-            padding: 40px 44px;
-            border-radius: 16px;
+            padding: 24px clamp(12px, 3vw, 48px);
             display: flex;
             flex-direction: column;
             align-items: center;
@@ -89,7 +85,10 @@
         }
 
         .prof-info .prof-link {
-            font-size: 0.85rem;
+            display: inline-block;
+            margin-top: 4px;
+            font-size: 0.88rem;
+            color: #3a4a5a;
         }
 
         section {
@@ -180,11 +179,11 @@
             font-weight: 500;
         }
 
-        /* --- Detalhes em grade --- */
+        /* --- Detalhes em grade (responsivo para qualquer largura) --- */
         .detail-grid {
             display: grid;
-            grid-template-columns: 1fr 2fr;
-            gap: 6px 16px;
+            grid-template-columns: minmax(160px, 230px) 1fr;
+            gap: 6px 20px;
             margin: 12px 0 8px 0;
             padding: 14px 18px;
             background: #f7f9fc;
@@ -215,14 +214,14 @@
             grid-column: 1 / -1;
             display: flex;
             flex-wrap: wrap;
-            gap: 4px 8px;
+            gap: 4px 12px;
             padding: 6px 0 0 0;
             border-top: 1px dashed #dce3ec;
             margin-top: 4px;
         }
 
         .detail-full .detail-label {
-            min-width: 110px;
+            min-width: 150px;
         }
 
         /* --- Listas de ementa, programa e bibliografia --- */
@@ -316,8 +315,11 @@
 
         /* --- Responsivo --- */
         @media (max-width: 640px) {
+            body {
+                padding: 12px 10px;
+            }
             .container {
-                padding: 24px 18px;
+                padding: 16px 8px;
             }
             .main-title,
             .subhead {
@@ -337,7 +339,7 @@
                 font-size: 0.98rem;
             }
             .detail-grid {
-                grid-template-columns: 1fr 1.5fr;
+                grid-template-columns: minmax(120px, 160px) 1fr;
                 gap: 4px 10px;
                 padding: 12px 14px;
             }
@@ -349,7 +351,8 @@
                 height: 80px;
             }
             .footer,
-            .section-nav {
+            .section-nav,
+            .prof-info .prof-link {
                 font-size: 0.78rem;
             }
             .content-list {
@@ -358,15 +361,18 @@
         }
 
         @media (max-width: 400px) {
+            body {
+                padding: 8px 6px;
+            }
             .container {
-                padding: 16px 12px;
+                padding: 12px 6px;
             }
             .main-title,
             .subhead {
                 font-size: 0.95rem;
             }
             .detail-grid {
-                grid-template-columns: 1fr 1.2fr;
+                grid-template-columns: 1fr;
                 padding: 10px 12px;
             }
             .course-title {
@@ -377,7 +383,8 @@
                 height: 60px;
             }
             .footer,
-            .section-nav {
+            .section-nav,
+            .prof-info .prof-link {
                 font-size: 0.72rem;
             }
             .content-list {
@@ -413,7 +420,6 @@
         <p class="course-title">
             FGA0095 – CODIFICAÇÃO E COMPRESSÃO DE SINAIS, IMAGENS E VÍDEO
         </p>
-   
 
         <p class="prof-info">
             <span class="highlight">Prof. Marcus Chaffim</span><br />
