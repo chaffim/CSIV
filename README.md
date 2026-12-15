@@ -36,4 +36,4 @@ FGA0157 Probabilidade e Estatística Aplicado à Engenharia.
 
 ### Detalhes sobre a Oferta mais recente na UnB | FCTE:
 
-[CSIV - wiki](https://github.com/chaffim/CSIV/wiki)
+[CSIV - Wiki](https://github.com/chaffim/CSIV/wiki)
