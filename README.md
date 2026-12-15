@@ -41,6 +41,8 @@ Créditos: 4 integralizáveis; Carga horária semanal prevista: 8 horas (4 horas
 
 ### Detalhes sobre a Oferta mais recente na UnB | FCTE:
 
+[CSIV - GitHub Pages](https://chaffim.github.io/CSIV)
+
 [CSIV - Wiki](https://github.com/chaffim/CSIV/wiki)
 
 ---
