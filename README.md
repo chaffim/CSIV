@@ -1,7 +1,7 @@
 ![UnB | FCTE | Engenharia Eletrônica](https://github.com/chaffim/unb/blob/main/logotipos/logoEngenhariaEletronicaFCTEkfg100px.png?raw=true)
 
 # CSIV
-**FGA0095 - Codificação e Compressão de Sinais, Imagens e Vídeo (CSIV)**
+**FGA0095 - Codificação e Compressão de Sinais, Imagens e Vídeo ([CSIV](https://github.com/chaffim/CSIV))**
 <br />
 
 *Disciplina Optativa de Graduação em Engenharia Eletrônica da Universidade de Brasília - UnB*
